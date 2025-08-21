@@ -25,7 +25,7 @@ source venv-personal/bin/activate
 pip install -r requirements.txt
 
 # 3. Ejecutar servidor de desarrollo
-uvicorn main:app --reload --port 8000
+uvicorn main1:app --reload --port 8000
 \`\`\`
 
 ## 📝 Notas del Desarrollador
